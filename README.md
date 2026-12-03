@@ -7,6 +7,12 @@
 
 # Neon Velocity
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="neon-velocity — A procedural retro side-scrolling shooter for Godot 4.3 — zero binary assets, every sprite and sound generated at runtime." width="100%">
+</p>
+<!-- visual:end -->
+
 **Play in the browser:** <https://drsamonline.github.io/neon-velocity/play/> — it
 installs as an app (PWA) and works offline after the first load.
 **Landing page:** <https://drsamonline.github.io/neon-velocity/>
