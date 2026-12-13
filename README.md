@@ -9,7 +9,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="neon-velocity — A procedural retro side-scrolling shooter for Godot 4.3 — zero binary assets, every sprite and sound generated at runtime." width="100%">
+  <img src="assets/readme/card.svg" alt="neon-velocity: A procedural retro side-scrolling shooter for Godot 4.3 - zero binary assets, every sprite and sound generated at runtime." width="100%">
 </p>
 <!-- visual:end -->
 
